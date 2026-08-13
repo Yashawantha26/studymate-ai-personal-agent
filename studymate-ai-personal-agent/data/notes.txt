@@ -1,0 +1,100 @@
+STUDYMATE AI - SAMPLE STUDY NOTES
+
+Subject: Operating Systems
+
+Topic: Process
+
+A process is a program in execution. A process includes the program code,
+current activity, program counter, CPU registers, and other resources.
+
+Process States:
+1. New - The process is being created.
+2. Ready - The process is waiting to be assigned to a CPU.
+3. Running - The process is currently being executed.
+4. Waiting - The process is waiting for an event or I/O operation.
+5. Terminated - The process has finished execution.
+
+CPU Scheduling:
+
+CPU scheduling is the process of selecting a process from the ready queue
+and allocating the CPU to it.
+
+Common CPU scheduling algorithms include:
+
+1. First Come First Serve (FCFS)
+   - Processes are executed in the order they arrive.
+   - It is simple to implement.
+   - It can cause the convoy effect.
+
+2. Shortest Job First (SJF)
+   - The process with the shortest CPU burst is selected first.
+   - It can provide a minimum average waiting time.
+   - It may cause starvation for longer processes.
+
+3. Round Robin (RR)
+   - Each process receives a fixed time quantum.
+   - After the time quantum expires, the process goes back to the ready queue.
+   - It is commonly used in time-sharing systems.
+
+4. Priority Scheduling
+   - Each process is assigned a priority.
+   - The CPU is allocated to the process with the appropriate highest priority.
+   - Starvation can occur for low-priority processes.
+
+Important Terms:
+
+Waiting Time:
+The total time a process spends waiting in the ready queue.
+
+Turnaround Time:
+The total time from submission of a process until its completion.
+
+Response Time:
+The time from submission of a request until the first response is produced.
+
+
+Subject: DBMS
+
+Topic: Database Normalization
+
+Normalization is a database design technique used to reduce data redundancy
+and improve data integrity.
+
+First Normal Form (1NF):
+A table is in 1NF when each attribute contains atomic values and there are
+no repeating groups.
+
+Second Normal Form (2NF):
+A table is in 2NF when it is in 1NF and every non-key attribute is fully
+dependent on the whole primary key.
+
+Third Normal Form (3NF):
+A table is in 3NF when it is in 2NF and there are no transitive dependencies
+of non-key attributes on the primary key.
+
+Advantages of Normalization:
+- Reduces data redundancy.
+- Improves data consistency.
+- Reduces update anomalies.
+- Makes database design more organized.
+
+
+Subject: Data Structures
+
+Topic: Stack
+
+A stack is a linear data structure that follows the LIFO principle.
+
+LIFO means Last In, First Out.
+
+Common stack operations:
+- Push: Adds an element to the top of the stack.
+- Pop: Removes the top element.
+- Peek: Returns the top element without removing it.
+- IsEmpty: Checks whether the stack is empty.
+
+Applications of stacks include:
+- Function calls.
+- Expression evaluation.
+- Undo operations.
+- Parentheses matching.
